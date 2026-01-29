@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <centre>
+      <div><h1>CALCULATOR</h1></div>
+      <div class="header-container">
+        <form class="tipCal-form">
+          <input
+            type="number"
+            placeholder="enter amount here"
+            id="amount"
+            required
+          />
+          <input type="number" placeholder="enter tip here" id="tip" required />
+          <div>
+            <button class="calBtn" id="tip-calculator">
+              Calculate Total Amount
+            </button>
+            <button class="rst" id="reset">Reset</button>
+            <div>
+              <h4>Total :</h4>
+              <p id="total"></p>
+            </div>
+            <div>
+              <h4>Tip Given :</h4>
+              <p id="tip_Given"></p>
+            </div>
+          </div>
+        </form>
+      </div>
+      <script src="script.js"></script>
+    </centre>
+  </body>
+</html>

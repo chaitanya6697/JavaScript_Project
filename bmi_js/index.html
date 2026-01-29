@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>BMI FORM</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <centre>
+      <centre><h2 class="title">BMI FORM</h2></centre>
+
+      <div class="header-container">
+        <form class="bmi-form">
+          <input type="text" required placeholder="enter your name" id="name" />
+          <input
+            type="number"
+            placeholder="enter your weight(kg)"
+            id="weight"
+            required
+          />
+
+          <input
+            type="number"
+            placeholder="enter your height(cm)"
+            id="height"
+            required
+          />
+          <button class="bmi-button" id="bmi-calculator">calculate</button>
+          <button class="bmi-button red" id="reset">Reset</button>
+          <p id="result"></p>
+        </form>
+      </div>
+
+      <script src="script.js"></script>
+    </centre>
+  </body>
+</html>

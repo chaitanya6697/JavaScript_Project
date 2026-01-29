@@ -1,0 +1,9 @@
+# ingore the below folders
+
+/callback_js
+/drive_js
+/jscript_js
+/object_js
+/object2_js
+/secondjs
+/settimeout_js

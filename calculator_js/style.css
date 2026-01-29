@@ -1,0 +1,23 @@
+* {
+  background-color: antiquewhite;
+}
+h1 {
+  color: rgb(110, 177, 177);
+}
+div {
+  color: black;
+  text-align: center;
+  font-size: medium;
+  font-family: Arial, Helvetica, sans-serif;
+  gap: initial;
+}
+input {
+  padding: 5px;
+}
+button {
+  text-align: center;
+  color: white;
+  background-color: rgb(63, 165, 63);
+  gap: initial;
+  margin-top: 10px;
+}

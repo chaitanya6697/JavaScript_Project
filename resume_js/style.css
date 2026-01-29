@@ -1,0 +1,43 @@
+.section {
+  margin: auto;
+  display: block;
+  max-width: 800px;
+  padding: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: green;
+  border-bottom: 3px solid green;
+  box-shadow: 0px 4px 8px 0px black;
+}
+.section-content {
+  margin: auto;
+  display: block;
+  max-width: 800px;
+  padding: 10px;
+  color: black;
+}
+.language-css {
+  background-color: green;
+  padding: 5px;
+  display: inline-block;
+  border-radius: 50px;
+  margin: 10px 10px 10px 0;
+  color: white;
+}
+button {
+  margin: auto;
+  display: inline-block;
+  border: none;
+  padding: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  background-color: green;
+}
+button:hover {
+  background-color: yellowgreen;
+}
+.foot {
+  background-color: grey;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
